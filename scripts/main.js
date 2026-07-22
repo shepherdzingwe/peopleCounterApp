@@ -23,7 +23,7 @@ function save() {
 
 // grab the paragraph element and store it
 let welcomeEl = document.getElementById("welcome-el");
-let myName = "Shepherd Zingwe";
+let myName = "John Doe";
 let greeting = "Welcome back, "
 
 //reneder tthe welcome msge using the inner.Text
